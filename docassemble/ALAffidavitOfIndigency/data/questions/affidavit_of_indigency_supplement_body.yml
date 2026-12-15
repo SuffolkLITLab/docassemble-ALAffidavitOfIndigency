@@ -333,7 +333,7 @@ fields:
     show if:
       variable: users[0].nonemployment[i].source
       is: other
-  - Times per year you recieve this income: users[0].nonemployment[i].times_per_year
+  - Times per year you receive this income: users[0].nonemployment[i].times_per_year
     input type: radio
     code: |
       times_per_year_list
@@ -344,7 +344,7 @@ id: nonemployment-income-amount
 question: |
   Tell us about your ${ nonemployment_income_terms.get(users[0].nonemployment[i].source, users[0].nonemployment[i].source.replace("_", " ")).lower() } income
 subquestion: |
-  For example, you might recieve disability benefits (SSDI) for $1000 once a month.
+  For example, you might receive disability benefits (SSDI) for $1000 once a month.
   % if i > 0:
   You have already told us about your ${ users[0].nonemployment.complete_elements().as_noun("income") } from ${ list_incomes(users[0].nonemployment) }.
   % endif
